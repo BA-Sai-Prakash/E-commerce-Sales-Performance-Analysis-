@@ -47,5 +47,6 @@ A top-customers table
 
 👤 Author :—
 Samineni Durga Sai Sri Prakash
-MBA (Business Analytics) |
-LinkedIn · officialsaiprakash08052002@gmail.com
+MBA (Business Analytics) 
+https://www.linkedin.com/in/samineni-prakash 
+Mail-officialsaiprakash08052002@gmail.com
